@@ -7,6 +7,14 @@
 
 界面为扁平化风格（WPF），支持拖放、文件夹批量、多文件并发、实时进度、取消。
 
+## 界面预览
+
+| 主界面（拖放 + 批量列表） | 设置面板 |
+|:---:|:---:|
+| ![主界面](docs/screenshots/main.png) | ![设置](docs/screenshots/settings.png) |
+
+主界面支持视频拖放、文件夹批量、本地 Whisper / 百炼云 ASR 双链路切换、实时进度与取消；设置面板中 API Key 与 OSS 密钥均为密码框（DPAPI 加密仅存本机）。
+
 > **依赖说明**：本仓库不含 whisper.cpp 可执行文件与模型，也不含 ffmpeg。请按下方「依赖」一节自行放置：`bin\whisper\`（本地推理引擎）、`bin\whisper-vulkan\`（GPU 引擎，可选）、`bin\ffmpeg\`（或安装 ffmpeg 到 PATH）。API Key 与 OSS AccessKeySecret 由你在界面中填写，程序用 Windows DPAPI 加密后仅保存在本机 `config.json`，不随仓库分发。
 
 ## 快速开始
