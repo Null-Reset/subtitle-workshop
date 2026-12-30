@@ -1,0 +1,15 @@
+# runtime data & secrets
+config.json
+logs/
+*.log
+
+# binaries & models (self-provided, see README)
+bin/
+*.bin
+*.exe
+*.dll
+
+# editor
+.vscode/
+.idea/
+.DS_Store
